@@ -119,7 +119,7 @@ resource "aws_lb_target_group" "alb-lb-tg" {
   # resource is ready
   depends_on  = [aws_lb.lb]
   name        = var.tg-name
-  target_type = "instances"
+  target_type = "instance"
   port        = 80
   protocol    = "HTTP"
   vpc_id      = data.aws_vpc.main.id
@@ -156,7 +156,7 @@ resource "aws_launch_template" "mp1-lt" {
     enabled = false
   }
   placement {
-    availability_zone = data.aws_availability_zones.primary.id[0]
+    availability_zone = data.aws_availability_zones.primary.names[0]
   }
   
   block_device_mappings {

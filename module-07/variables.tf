@@ -17,7 +17,7 @@ variable "key-name" {}
 variable "vpc_security_group_ids" {}
 variable "cnt" {}
 variable "install-env-file" {}
-variable "az" { default = ["us-east-2a", "us-east2b", "us-east-2c"] }
+variable "az" { default = ["us-east-2a", "us-east-2b", "us-east-2c"] }
 variable "elb-name" {}
 variable "tg-name" {}
 variable "asg-name" {}
@@ -26,3 +26,5 @@ variable "min" { default = 2 }
 variable "max" { default = 5 }
 variable "desired" { default = 3 }
 variable "module-tag" {}
+variable "raw-s3-bucket" {}
+variable "finished-s3-bucket" {}
